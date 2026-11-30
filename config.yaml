@@ -1,0 +1,8 @@
+app:
+  starting_capital_inr: 25000
+  brokerage_bps: 10
+  slippage_bps: 5
+  max_position_pct: 0.10
+  risk_per_trade_pct: 0.01
+  prediction_horizon_days: 5
+  minimum_training_rows: 300
